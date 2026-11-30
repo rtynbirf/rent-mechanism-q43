@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/rent-mechanism-q43"><img src="banner.png" width="100%" alt="rent-mechanism-q43 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/rent-mechanism-q43@main/repo-muse.svg" width="100%" alt="Муза rent-mechanism-q43: мастерская ДА ВИНЧИ · МЕХАНИЗМ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 103 | 8 | 90 | 2026-11-28 | 1 |
+| 108 | 11 | 104 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# rent-mechanism-q43
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/rent-mechanism-q43"><img src="banner.png" width="100%" alt="rent-mechanism-q43 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # rent-mechanism-q43
 
